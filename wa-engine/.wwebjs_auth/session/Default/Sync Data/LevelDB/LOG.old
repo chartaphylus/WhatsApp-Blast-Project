@@ -1,0 +1,4 @@
+2026/07/14-14:11:35.015 1118 Creating DB D:\Kerjaan\Pak Tanto\codingan\WhatsAppBlast\wa-engine\.wwebjs_auth\session\Default\Sync Data\LevelDB since it was missing.
+2026/07/14-14:11:35.049 1118 Reusing MANIFEST D:\Kerjaan\Pak Tanto\codingan\WhatsAppBlast\wa-engine\.wwebjs_auth\session\Default\Sync Data\LevelDB/MANIFEST-000001
+2026/07/14-14:11:35.052 1118 Recovering log #3
+2026/07/14-14:11:35.054 1118 Reusing old log D:\Kerjaan\Pak Tanto\codingan\WhatsAppBlast\wa-engine\.wwebjs_auth\session\Default\Sync Data\LevelDB/000003.log 

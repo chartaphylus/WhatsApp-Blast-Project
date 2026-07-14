@@ -1,0 +1,4 @@
+2026/07/14-14:11:35.112 1118 Creating DB D:\Kerjaan\Pak Tanto\codingan\WhatsAppBlast\wa-engine\.wwebjs_auth\session\Default\shared_proto_db\metadata since it was missing.
+2026/07/14-14:11:35.147 1118 Reusing MANIFEST D:\Kerjaan\Pak Tanto\codingan\WhatsAppBlast\wa-engine\.wwebjs_auth\session\Default\shared_proto_db\metadata/MANIFEST-000001
+2026/07/14-14:11:35.147 1118 Recovering log #3
+2026/07/14-14:11:35.149 1118 Reusing old log D:\Kerjaan\Pak Tanto\codingan\WhatsAppBlast\wa-engine\.wwebjs_auth\session\Default\shared_proto_db\metadata/000003.log 

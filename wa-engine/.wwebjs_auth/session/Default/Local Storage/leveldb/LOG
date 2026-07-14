@@ -1,0 +1,6 @@
+2026/07/14-14:11:58.699 67a0 Creating DB D:\Kerjaan\Pak Tanto\codingan\WhatsAppBlast\wa-engine\.wwebjs_auth\session\Default\Local Storage\leveldb since it was missing.
+2026/07/14-14:11:58.723 67a0 Reusing MANIFEST D:\Kerjaan\Pak Tanto\codingan\WhatsAppBlast\wa-engine\.wwebjs_auth\session\Default\Local Storage\leveldb/MANIFEST-000001
+2026/07/14-14:11:58.725 67a0 Recovering log #3
+2026/07/14-14:11:58.725 67a0 Level-0 table #3: started
+2026/07/14-14:11:58.733 67a0 Level-0 table #3: 20852 bytes OK
+2026/07/14-14:11:58.740 67a0 Delete type=0 #3
